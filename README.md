@@ -1,4 +1,5 @@
 # Jharkhand Tourism Website 🌿
+(It was made for the SIH)
 
 A comprehensive tourism platform for Jharkhand state featuring local guides, destination information, trip planning tools, and immersive experiences.
 
